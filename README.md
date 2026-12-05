@@ -1,15 +1,15 @@
-<h1 align="center"> BWC </h1>
+<h1 align="center"> KINGS-MDX </h1>
 
 <p align="center">
-  <a href="https://github.com/kephakings1/BWC">
-    <img alt="BWC docs" height="350" src="https://files.brevo.host/f/jj25m08sf7.jpg">
+  <a href="https://github.com/kephakings1/KINGS-MDX">
+    <img alt="KINGS-MDX docs" height="350" src="https://files.brevo.host/f/jj25m08sf7.jpg">
   </a>
 </p>
 
 <p align="center">
     <strong>1. 𝔽𝕆ℝ𝕂 ℝ𝔼ℙ𝕆𝕊𝕀𝕋𝕆ℝ𝕐</strong>
   <br>
-    <a href="https://github.com/kephakings1/BWC/fork" target="_blank">
+    <a href="https://github.com/kephakings1/KINGS-MDX/fork" target="_blank">
         <img alt="Fork Repo" src="https://img.shields.io/badge/Fork%20Repo-100000?style=for-the-badge&logo=scan&logoColor=white&labelColor=orange&color=orange"/>
     </a>
 </p>
