@@ -25,7 +25,7 @@
 <p align="center">
     <strong>3. 𝔻𝔼ℙ𝕃𝕆𝕐 𝕋𝕆 ℍ𝔼ℝ𝕆𝕂𝕌</strong>
     <br>
-    <a href="https://dashboard.heroku.com/new?template=https://github.com/kephakings1/BWC#main" target="_blank">
+    <a href="https://dashboard.heroku.com/new?template=https://github.com/kephakings1/KINGS-MDX" target="_blank">
         <img alt="Deploy to heroku" src="https://img.shields.io/badge/Deploy-100000?style=for-the-badge&logo=scan&logoColor=white&labelColor=blue&color=blue"/>
     </a>
 </p>
