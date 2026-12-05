@@ -1,9 +1,9 @@
 {
-  "name":"BWC",
+  "name":"KINGS-MDX",
   "description":"Best whatsapp bot💥 developed by KINGS",
   "keywords":["bot","node","baileys","whatsapp"],
   "logo":"https://files.brevo.host/f/jj25m08sf7.jpg",
-  "repository":"https://github.com/kephakings1/BWC",
+  "repository":"https://github.com/kephakings1/KINGS-MDX",
   "succes_url":"/",
   "stack":"heroku-24",
   "env":{
